@@ -1,5 +1,3 @@
-"""Autopilot for the practice hotel. Standard library only.
-Set HOTEL_KEY (required) and ANTHROPIC_API_KEY (optional, better reading of text)."""
 import json, os, re, time, urllib.request
 
 BASE = "https://ai-interview.azzurrohotels.com/api/hotel/v1"
